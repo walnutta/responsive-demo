@@ -33,22 +33,27 @@ header a {
   text-decoration: none;;
 }
 
+/*
 img {
   width: 100%;
 }
+*/
 
 .image-grid {
-  display: flex;
-  flex-wrap: wrap;
   list-style-type: none;
   margin: 0;
   padding: 0;
+  /*
+  display: flex;
+  flex-wrap: wrap;
+  */
 }
 
+/*
 .image-grid li {
   flex-grow: 2;
 }
-
+*/
 main {
   padding: 40px;
 }
@@ -56,6 +61,7 @@ main {
 
 /* Breakpoints based on Bootstrap responsive guidelines */
 /* https://getbootstrap.com/docs/5.0/layout/breakpoints/ */
+/*
 @media screen and (max-width: 616px) {
   header {
     background: #ED254E;
@@ -98,3 +104,4 @@ main {
     background: #465362;
   }
 }
+*/
